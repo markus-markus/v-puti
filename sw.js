@@ -1,5 +1,5 @@
-const cacheName='trip-c29f60bf6eb910a9995d1396';
-self.addEventListener('install',e=>e.waitUntil(caches.open(cacheName).then(c=>c.addAll(['./','./icon.png'])).then(()=>self.skipWaiting())));
+const cacheName='trip-90e20183f8914b2626c756fe';
+self.addEventListener('install',e=>e.waitUntil(caches.open(cacheName).then(c=>c.addAll([new Request('./',{cache:'reload'}),'./icon.png'])).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch',e=>{
 const url=new URL(e.request.url);url.hash='';
