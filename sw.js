@@ -1,4 +1,4 @@
-const cacheName='trip-57ff4540bb8eea88eb3d7367';
+const cacheName='trip-30d8d825f537531981070160';
 self.addEventListener('install',e=>e.waitUntil(caches.open(cacheName).then(c=>c.addAll([new Request('./',{cache:'reload'}),'./icon.png'])).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch',e=>{
